@@ -187,7 +187,7 @@ The uploaded image appears in the sidebar, and retrieved images with similarity 
 
 ## Demo
 
-![Web App Demo](webapp/web-app.png)
+![Web App Demo](image-retrieval/webapp/web-app.png)
 
 The system provides:
 - Real-time image upload  
