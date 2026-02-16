@@ -71,7 +71,7 @@ cd AI-Powered-Image-Retrieval-With-Vector-Databases
 
 ## Installation
 
-### Create Virtual Environment (Recommended)
+### Create Virtual Environment
 
 ```bash
 python -m venv venv
@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Step 1: (Optional) Add Custom Model Weights
+### Step 1: Add Custom Model Weights
 
 If using custom-trained weights, create:
 
